@@ -1,0 +1,13 @@
+.about-us-container {
+  max-width: 480px;
+  padding: 24px 28px;
+  background: rgba(0, 0, 0, 0.55);
+  border-radius: 12px;
+  color: #fff;
+  text-align: left;
+  line-height: 1.6;
+}
+
+.about-us-container h2 {
+  margin-top: 0;
+}
